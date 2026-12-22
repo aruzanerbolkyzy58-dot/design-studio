@@ -128,7 +128,7 @@ export default function ContactForm({ services = [], budgetOptions = [], initial
             id="req-name"
             type="text"
             className={`form-input${errors.name ? ' error' : ''}`}
-            placeholder="Алексей Петров"
+            placeholder="Алия Серикова"
             value={form.name}
             onChange={(e) => handleChange('name', e.target.value)}
           />
@@ -143,7 +143,7 @@ export default function ContactForm({ services = [], budgetOptions = [], initial
             id="req-email"
             type="email"
             className={`form-input${errors.email ? ' error' : ''}`}
-            placeholder="name@company.ru"
+            placeholder="name@company.kz"
             value={form.email}
             onChange={(e) => handleChange('email', e.target.value)}
           />
@@ -158,7 +158,7 @@ export default function ContactForm({ services = [], budgetOptions = [], initial
             id="req-phone"
             type="tel"
             className="form-input"
-            placeholder="+7 (900) 000-00-00"
+            placeholder="+7 (701) 000-00-00"
             value={form.phone}
             onChange={(e) => handleChange('phone', e.target.value)}
           />

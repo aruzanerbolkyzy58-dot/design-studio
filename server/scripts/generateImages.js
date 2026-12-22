@@ -172,7 +172,7 @@ function buildMapSvg() {
       <circle cx="635" cy="395" r="7" fill="#FFFFFF"/>
       <rect x="665" y="340" width="290" height="76" rx="12" fill="#18181B"/>
       <text x="685" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Студия «Модуль»</text>
-      <text x="685" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#CBD5E1">ул. Малышева, 51 · офис 408</text>
+      <text x="685" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#CBD5E1">пр. Достык, 89 · офис 408</text>
     </svg>
   `;
 }

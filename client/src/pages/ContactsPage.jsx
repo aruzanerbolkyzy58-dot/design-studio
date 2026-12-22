@@ -6,7 +6,7 @@ import ContactForm from '../components/ContactForm';
 export default function ContactsPage() {
   useDocumentTitle(
     'Контакты',
-    'Свяжитесь с дизайн-студией «Модуль»: адрес в Екатеринбурге, телефон, почта и форма заявки на проект.'
+    'Свяжитесь с дизайн-студией «Модуль»: адрес в Алматы, телефон, почта и форма заявки на проект.'
   );
 
   const [searchParams] = useSearchParams();
@@ -45,12 +45,12 @@ export default function ContactsPage() {
               <div className="work-meta-item">
                 <span>Телефон</span>
                 <strong>
-                  <a href="tel:+73432894110">{contacts?.phone || '+7 (343) 289-41-10'}</a>
+                  <a href="tel:+77273451820">{contacts?.phone || '+7 (727) 345-18-20'}</a>
                 </strong>
               </div>
               <div className="work-meta-item">
                 <span>Адрес студии</span>
-                <strong>{contacts?.address || 'г. Екатеринбург, ул. Малышева, 51, офис 408'}</strong>
+                <strong>{contacts?.address || 'г. Алматы, пр. Достык, 89, офис 408'}</strong>
               </div>
               <div className="work-meta-item">
                 <span>График работы</span>
@@ -61,7 +61,7 @@ export default function ContactsPage() {
             <div className="work-cover-wrap" style={{ marginBottom: 0 }}>
               <img
                 src={contacts?.mapImage || '/images/studio-map.webp'}
-                alt="Схема расположения офиса дизайн-студии Модуль на ул. Малышева, 51"
+                alt="Схема расположения офиса дизайн-студии Модуль на пр. Достык, 89"
                 loading="lazy"
               />
             </div>

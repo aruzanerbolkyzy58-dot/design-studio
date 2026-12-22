@@ -29,9 +29,9 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:+73432894110">{contacts?.phone || '+7 (343) 289-41-10'}</a>
+                <a href="tel:+77273451820">{contacts?.phone || '+7 (727) 345-18-20'}</a>
               </li>
-              <li>{contacts?.address || 'г. Екатеринбург, ул. Малышева, 51, офис 408'}</li>
+              <li>{contacts?.address || 'г. Алматы, пр. Достык, 89, офис 408'}</li>
             </ul>
           </div>
 

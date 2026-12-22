@@ -97,20 +97,20 @@ async function seedRequestsIfEmpty() {
 
   const demoRequests = [
     {
-      name: 'Игорь Смирнов',
-      email: 'smirnov@uraltea.example',
-      phone: '+7 (912) 450-11-22',
+      name: 'Тимур Алиев',
+      email: 'aliev@steppetea.example',
+      phone: '+7 (701) 450-11-22',
       service: 'Брендинг и айдентика',
-      budget: '150 000 – 350 000 ₽',
+      budget: '800 000 – 1 800 000 ₸',
       message: 'Нужен логотип и упаковка для новой линейки травяного чая из пяти вкусов.',
       status: 'new',
     },
     {
-      name: 'Мария Белова',
+      name: 'Мадина Белова',
       email: 'belova@klen-studio.example',
       phone: '',
       service: 'Веб-сайты и цифровые витрины',
-      budget: '350 000 – 700 000 ₽',
+      budget: '1 800 000 – 3 500 000 ₸',
       message: 'Хотим обновить корпоративный сайт и добавить каталог проектов с фильтрацией.',
       status: 'in_progress',
     },
