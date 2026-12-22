@@ -80,10 +80,17 @@ npm start
 
 ## Скриншоты
 
-> Перед сдачей сохраните скриншоты в папку `docs/screenshots/` с указанными именами:
+### Главная страница
+![Главная страница](docs/screenshots/home.png)
 
-- Главная страница: `docs/screenshots/home.png`
-- Портфолио (`/works`): `docs/screenshots/works.png`
-- Страница работы (`/works/:slug`): `docs/screenshots/work-detail.png`
-- Панель управления (`/admin`): `docs/screenshots/admin.png`
-- Мобильная версия (`375 px`): `docs/screenshots/mobile.png`
+### Портфолио (`/works`)
+![Портфолио](docs/screenshots/works.png)
+
+### Страница работы (`/works/:slug`)
+![Страница работы](docs/screenshots/work-detail.png)
+
+### Панель управления (`/admin`)
+![Панель управления](docs/screenshots/admin.png)
+
+### Мобильная версия (`375 px`)
+![Мобильная версия](docs/screenshots/mobile.png)
