@@ -1,0 +1,25 @@
+{
+  "name": "modul-design-studio",
+  "version": "1.0.0",
+  "description": "Веб-сайт портфолио дизайн-студии «Модуль» (клиент-серверное приложение)",
+  "main": "server/index.js",
+  "scripts": {
+    "postinstall": "npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "npm run build && node server/index.js",
+    "server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "node server/scripts/initAndSeed.js",
+    "generate-images": "node server/scripts/generateImages.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.5",
+    "sqlite3": "^5.1.7"
+  }
+}

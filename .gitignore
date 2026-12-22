@@ -1,0 +1,26 @@
+# Зависимости
+node_modules/
+client/node_modules/
+
+# Переменные окружения
+.env
+*.env.local
+
+# Сборка фронтенда
+client/dist/
+
+# База данных SQLite
+*.sqlite
+*.sqlite3
+*.db
+server/db/*.sqlite
+server/db/*.db
+
+# Загруженные пользователями/админом файлы (кроме .gitkeep)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Логи и системные файлы
+npm-debug.log*
+.DS_Store
+Thumbs.db
