@@ -12,9 +12,11 @@ client/dist/
 # База данных SQLite
 *.sqlite
 *.sqlite3
+*.sqlite-shm
+*.sqlite-wal
 *.db
-server/db/*.sqlite
-server/db/*.db
+server/db/*.sqlite*
+server/db/*.db*
 
 # Загруженные пользователями/админом файлы (кроме .gitkeep)
 server/uploads/*
