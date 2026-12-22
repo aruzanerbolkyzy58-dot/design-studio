@@ -19,8 +19,11 @@ export default function Layout() {
 
   return (
     <div className="app-shell">
+      <a href="#main-content" className="skip-link">
+        Перейти к содержимому
+      </a>
       <Header />
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1} className="page-enter">
         <Outlet />
       </main>
       <Footer />

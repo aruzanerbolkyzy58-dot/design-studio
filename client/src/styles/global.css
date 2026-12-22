@@ -5,8 +5,8 @@
   --ink: #141416;
   --ink-secondary: #555861;
   --border: #e2dfd7;
-  --accent: #e11d48;
-  --accent-hover: #be123c;
+  --accent: #cf153f;
+  --accent-hover: #a80e31;
   --accent-soft: #fff1f2;
   --success: #0f766e;
   --success-soft: #ecfdf5;
@@ -1328,4 +1328,56 @@ textarea {
   cursor: pointer;
   font-size: 1rem;
 }
+
+/* Доступность (skip-link) и плавное появление страниц */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  left: 16px;
+}
+
+.page-enter {
+  animation: fadeUp 0.28s ease both;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero {
+    padding: 56px 0 48px;
+  }
+
+  .form-card,
+  .modal-card {
+    padding: 20px;
+  }
+
+  .stats-band {
+    padding: 28px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 

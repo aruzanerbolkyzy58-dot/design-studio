@@ -1,4 +1,15 @@
+import { useEffect } from 'react';
+
 export default function ConfirmModal({ open, title, message, confirmLabel = 'Удалить', onConfirm, onCancel, busy }) {
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape' && !busy) onCancel();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [open, busy, onCancel]);
+
   if (!open) return null;
 
   return (
