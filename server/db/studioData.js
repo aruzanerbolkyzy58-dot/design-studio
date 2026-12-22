@@ -91,11 +91,11 @@ const SERVICES = [
 // Команда студии (5 человек)
 const TEAM = [
   {
-    id: 'artem-volkov',
-    name: 'Артём Волков',
-    role: 'Основатель и арт-директор',
+    id: 'erbolkyzy-aruzhan',
+    name: 'Ерболқызы Аружан',
+    role: 'Основательница и арт-директор',
     bio: '10 лет в цифровом и графическом дизайне. Отвечает за концептуальное видение проектов и финальное качество.',
-    photo: '/images/team/artem-volkov.webp',
+    photo: '/images/team/erbolkyzy-aruzhan.webp',
   },
   {
     id: 'elena-sokolova',
